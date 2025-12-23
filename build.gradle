@@ -1,0 +1,6 @@
+task greetingTask {
+    doLast {
+        def nama = project.findProperty('nama') ?: 'Gradle User'
+        println "Hello, ${nama}! Welcome to Gradle World!"
+    }
+}
